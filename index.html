@@ -762,7 +762,8 @@
       <label class="field"><span>Details</span><textarea name="message" rows="5" required placeholder="Headcount, timing, anything we should know"></textarea></label>
       <button class="btn btn--dark" type="submit">Send booking request</button>
       <p class="form__status" role="status" aria-live="polite"></p>
-    </form>
+    <p class="form__privacy" style="font-size:.875rem;margin-top:10px">We'll use this to reply about your event. We won't text you marketing. See our <a href="/privacy" style="text-decoration:underline">Privacy Policy</a>.</p>
+</form>
   </div>
 </section>
 
@@ -820,8 +821,7 @@
 
 <!-- MAP -->
 <section class="map" id="visit" aria-label="Map and directions">
-  <iframe title="Map showing Garage Sale Bar at 747 Douglas Ave, Nashville" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-    src="https://www.google.com/maps?q=Garage+Sale+Bar,+747+Douglas+Ave+Suite+101A,+Nashville,+TN+37207&amp;z=15&amp;output=embed"></iframe>
+  <button class="btn map__load" type="button" data-map="https://www.google.com/maps?q=Garage+Sale+Bar,+747+Douglas+Ave+Suite+101A,+Nashville,+TN+37207&amp;z=15&amp;output=embed" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">Show the map</button>
   <a class="map__link btn" href="https://maps.app.goo.gl/jQBhYGxGyqtPkwmn8" target="_blank" rel="noopener">Get directions</a>
 </section>
 
@@ -839,7 +839,8 @@
         <label class="field"><span>Email address</span><input type="email" name="email" autocomplete="email" required></label>
         <button class="btn" type="submit">Subscribe</button>
         <p class="form__status" role="status" aria-live="polite"></p>
-      </form>
+      <p class="form__privacy" style="font-size:.875rem;margin-top:10px">By subscribing you agree to get emails from us. Unsubscribe any time. See our <a href="/privacy" style="text-decoration:underline">Privacy Policy</a>.</p>
+</form>
     </section>
     <section class="footer__col">
       <h2>Hours</h2>
@@ -875,6 +876,10 @@
       <li><a href="index.html#happy-hour">Happy Hour</a></li>
       <li><a href="book.html">Book an Event</a></li>
       <li><a href="index.html#visit">Visit</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="/terms">Terms</a></li>
+      <li><a href="/cookies">Cookies</a></li>
+      <li><a href="/accessibility">Accessibility</a></li>
     </ul>
   </nav>
   <div class="footer__brand">
@@ -891,12 +896,12 @@
     </svg>
     <p class="footer__sign"><em>for our neighbors.</em></p>
   </div>
-  <p class="footer__legal">© <span id="year">2026</span> Garage Sale Bar. Please drink responsibly.</p>
+  <p class="footer__legal">© <span id="year">2027</span> Good Baby Management LLC. Please drink responsibly.</p>
 </footer>
 
 <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 
 <script src="js/events-data.js?v=17" defer></script>
-<script src="js/main.js?v=17" defer></script>
+<script src="js/main.js?v=18" defer></script>
 </body>
 </html>

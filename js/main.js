@@ -181,4 +181,13 @@
         });
     });
   });
+
+  /* Map loads only when asked, so Google gets nothing from visitors who don't open it */
+  var mapBtn = document.querySelector('[data-map]');
+  if (mapBtn) mapBtn.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.title = 'Map showing Garage Sale Bar at 747 Douglas Ave, Nashville';
+    f.src = mapBtn.getAttribute('data-map');
+    mapBtn.replaceWith(f);
+  });
 })();
